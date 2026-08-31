@@ -142,12 +142,14 @@ function openMobileNav() {
     navLinksEl.classList.add('open');
     navOverlay.classList.add('active');
     document.body.style.overflow = 'hidden';
+    mobileMenuBtn.setAttribute('aria-expanded', 'true');
 }
 
 function closeMobileNav() {
     navLinksEl.classList.remove('open');
     navOverlay.classList.remove('active');
     document.body.style.overflow = '';
+    mobileMenuBtn.setAttribute('aria-expanded', 'false');
 }
 
 mobileMenuBtn.addEventListener('click', () => {
