@@ -111,12 +111,26 @@ Tracks mouse position over `.card` elements and sets CSS custom properties for t
 
 ```javascript
 document.querySelectorAll('.card').forEach(card => {
+    let rafId = null;
+    let cachedX = 0;
+    let cachedY = 0;
+
     card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = ((e.clientX - rect.left) / rect.width) * 100;
-        const y = ((e.clientY - rect.top) / rect.height) * 100;
-        card.style.setProperty('--ripple-x', x + '%');
-        card.style.setProperty('--ripple-y', y + '%');
+        // Cache coordinates to avoid accessing stale event object later
+        // Update them on every event, so the tail events aren't dropped
+        cachedX = e.clientX;
+        cachedY = e.clientY;
+
+        if (rafId) return; // Prevent layout trashing by throttling
+
+        rafId = requestAnimationFrame(() => {
+            const rect = card.getBoundingClientRect();
+            const x = ((cachedX - rect.left) / rect.width) * 100;
+            const y = ((cachedY - rect.top) / rect.height) * 100;
+            card.style.setProperty('--ripple-x', x + '%');
+            card.style.setProperty('--ripple-y', y + '%');
+            rafId = null;
+        });
     });
 });
 ```
