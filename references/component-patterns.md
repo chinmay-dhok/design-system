@@ -117,7 +117,7 @@ Sticky navbar with glassmorphism on scroll.
                 <!-- Sun/Moon SVG -->
             </button>
         </div>
-        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
             <span class="material-symbols-rounded">menu</span>
         </button>
     </div>
