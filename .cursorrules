@@ -1,0 +1,73 @@
+# Chinmay Dhok — Design System
+# Read SKILL.md in the repo root for the full design system. This is a summary.
+
+## Ecosystem
+# Web pages (chinmay-dhok.github.io) — Premium Glassmorphism
+# PDF artifacts (resumes, cover letters) — Clean 2-column print
+# GitHub profile (chinmay-dhok/README.md) — Badge-rich markdown
+# Gemini Sparks — Glassmorphism + Gemini Brand
+# LinkedIn posts — Structured, metrics-driven content
+
+## Web Pages
+# Font: Outfit (Google Fonts). NEVER use system fonts.
+# Colors: Material 3 tokens. Dark default: #0f1115 bg, #a8c7fa primary, #38bdf8 tertiary.
+# Light mode: #f8fafc bg, #2563eb primary, #0ea5e9 tertiary.
+# Glassmorphism: backdrop-filter: blur(24px) on surfaces. Always include -webkit- prefix.
+# Motion: M3 Expressive spring-physics curves. NEVER use ease or ease-in-out.
+#   - Default spatial: cubic-bezier(0.38, 1.21, 0.22, 1.00) — for position/size
+#   - Default effects: cubic-bezier(0.34, 0.80, 0.34, 1.00) — for opacity/color
+#   - Duration: 150ms (fast), 350ms (medium), 500ms (default)
+# Card hover: translateY(-8px) scale(1.02) + enhanced blue box-shadow.
+# Card press: scale(0.97) with fast duration.
+# Card icon: Circle → Rounded square (50% → 16px) with color inversion on hover.
+# Card ripple: ::after radial-gradient follows mouse via --ripple-x/--ripple-y JS.
+# Nav link: Underline expands from center on hover.
+# Shapes: xl=28px, lg=20px, md=16px, sm=12px, full=100px.
+# Icons: Material Symbols Rounded (filled, opsz=24).
+# Background: Three fixed blurred gradient orbs (blue, purple, magenta) with float animation.
+# Accessibility: prefers-reduced-motion, focus-visible, semantic heading hierarchy.
+# Security: CSP meta tag on every page (self + Google Fonts + inline styles/scripts).
+
+## Gemini Sparks
+# Brand tokens: --gemini-blue: #4285F4, --gemini-purple: #8E75B2.
+# Gradient: linear-gradient(135deg, #4285F4, #8E75B2, #E9437A).
+# Spark cards: asymmetric radii (xl xl sm xl), Google Blue accent.
+
+## PDF Artifacts
+# Font: Inter (Google Fonts). Icons: Font Awesome 6.4.
+# Layout: Sidebar 3in (#1A2E35) + Main 5.5in (#FFFFFF).
+# Page: @page { size: letter; margin: 0 }. Body: 8.5in × 10.5in.
+# Strictly single page: @media print { overflow: hidden !important }.
+# Accent: #2563EB. Body text: #334155. Sidebar text: #E2E8F0.
+
+## GitHub Profile
+# NEVER remove the capsule-render header banner (customColorList=2563eb,0ea5e9,38bdf8).
+# shields.io badge scheme: #2563eb (primary), #0ea5e9 (cyan), #EA4335 (red), #252525 (dark).
+# style=for-the-badge for CTAs, style=flat-square for tech stack badges.
+# 3-column <table> for Technical Arsenal (Cloud, Security, AI).
+# Featured Projects markdown table with emoji prefixes: 🛡️🎯🔍🔗🤖.
+# Certifications inside <details> collapsible.
+# Stats: github-readme-stats + streak-stats, theme=transparent, hide_border=true.
+
+## Content Voice
+# Tagline: "Bridging the gap between high-velocity engineering and rigorous enterprise compliance."
+# Tone: Confident, technical, concise. No buzzword fluff.
+# Always use specifics: "524+ repos", "SOC 2 Type II clean reports", "1500+ users".
+# LinkedIn emojis (sparingly): 🛡️ 🚀 🔐 ☁️ 🤖 📜
+
+## File Naming
+# Profile photo: main_profile.jpg (circular, border: 2px solid primary).
+# PDFs: Chinmay_Dhok_{Type}_{Year}.pdf.
+# HTML: lowercase, hyphenated (cover-letter.html, daily-news.html).
+# Sparks: sparks/{topic-slug}.html.
+
+## Reference Files (read for implementation details)
+# references/web-design-tokens.md — Full CSS variable reference
+# references/pdf-artifact-guide.md — PDF/print layout rules
+# references/github-profile-guide.md — Profile README conventions
+# references/component-patterns.md — Copy-paste HTML patterns
+# references/javascript-behaviors.md — All JS modules (theme, reveal, ripple, nav, PWA)
+# references/pwa-config.md — manifest.json, service worker, security headers
+# references/linkedin-templates.md — Post structures and templates
+# examples/base-web-styles.css — Reusable web CSS
+# examples/base-pdf-styles.css — Reusable print CSS
