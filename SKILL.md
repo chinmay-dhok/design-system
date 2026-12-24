@@ -18,6 +18,7 @@ Activate this skill whenever the user asks to:
 
 - Create or modify any page on `chinmay-dhok.github.io` (portfolio, cover letter, playbook, sparks)
 - Create a new Gemini Spark page
+- Build or restyle a Cloud, AI, cost, or telemetry dashboard (see [`references/usage-dashboard-architecture.md`](references/usage-dashboard-architecture.md) and [`examples/usage-dashboard-starter.css`](examples/usage-dashboard-starter.css))
 - Generate a new PDF artifact (resume, cover letter, accomplishments document)
 - Update the `chinmay-dhok` GitHub profile `README.md`
 - Create LinkedIn posts or career-marketing content

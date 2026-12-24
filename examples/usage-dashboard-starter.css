@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Reusable Telemetry & Cost Dashboard Starter CSS (v2.1)
+   Palette: chinmaydhok.com Material 3 (Dark default + Light mode)
+   Layout: Hero Gauge -> Sticky Pill Bar -> Findings -> KPIs -> Ring Cards ->
+           Inline Spotlight Drawer -> Explore Sub-Tabs + Sticky Totals Table
+   ========================================================================== */
+
+:root {
+  --bg: #131314;
+  --surface: #1e1f20;
+  --surface-2: #25272a;
+  --surface-elev: #2b2d30;
+  --border: rgba(227, 227, 227, 0.11);
+  --border-strong: rgba(138, 180, 248, 0.42);
+  --text: #e3e3e3;
+  --text-2: #c4c7c5;
+  --muted: #8e918f;
+
+  --blue: #8ab4f8;
+  --blue-bg: rgba(138, 180, 248, 0.14);
+  --blue-bd: rgba(138, 180, 248, 0.30);
+  --green: #81c995;
+  --green-bg: rgba(129, 201, 149, 0.14);
+  --green-bd: rgba(129, 201, 149, 0.30);
+  --amber: #fdd663;
+  --amber-bg: rgba(253, 214, 99, 0.13);
+  --amber-bd: rgba(253, 214, 99, 0.28);
+  --red: #f28b82;
+  --red-bg: rgba(242, 139, 130, 0.12);
+  --red-bd: rgba(242, 139, 130, 0.32);
+  --purple: #c58af9;
+  --purple-bg: rgba(197, 138, 249, 0.14);
+  --purple-bd: rgba(197, 138, 249, 0.32);
+
+  --hero-grad: linear-gradient(135deg, #1b2436 0%, #1e2235 55%, #23203a 100%);
+  --pill-grad: linear-gradient(135deg, #2d3e5f 0%, #3d3166 100%);
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.32);
+}
+
+[data-theme="light"] {
+  --bg: #f0f4f9;
+  --surface: #ffffff;
+  --surface-2: #f4f7fb;
+  --surface-elev: #e9eef6;
+  --border: #dde3ea;
+  --border-strong: rgba(11, 87, 208, 0.38);
+  --text: #1f1f1f;
+  --text-2: #3c4043;
+  --muted: #5f6368;
+
+  --blue: #0b57d0;
+  --blue-bg: #e8f0fe;
+  --blue-bd: #a8c7fa;
+  --green: #146c2e;
+  --green-bg: #e6f4ea;
+  --green-bd: #a8dab5;
+  --amber: #945800;
+  --amber-bg: #fef0c7;
+  --amber-bd: #fdd663;
+  --red: #b3261e;
+  --red-bg: #fce8e6;
+  --red-bd: #f2b8b5;
+  --purple: #681da8;
+  --purple-bg: #f3e8fd;
+  --purple-bd: #d7aefb;
+
+  --hero-grad: linear-gradient(135deg, #041e49 0%, #062e5b 58%, #1c2f68 100%);
+  --pill-grad: linear-gradient(135deg, #d3e3fd 0%, #e9ddff 100%);
+  --shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+}
+
+.dash-shell { max-width: 1320px; margin: 0 auto; padding: 0 20px; }
+.dash-hero { background: var(--hero-grad); color: #eef2f6; border-radius: 0 0 22px 22px; padding: 20px 26px 26px; box-shadow: var(--shadow); }
+.dash-bar { position: sticky; top: 0; z-index: 40; padding: 10px 0; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid transparent; }
+.dash-bar.is-stuck { border-bottom-color: var(--border); }
+
+.dash-findings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.dash-kpis     { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.dash-pgrid    { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+.dash-ladder   { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+
+.dash-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.dash-rec {
+  border-radius: 11px;
+  padding: 9px 11px;
+  font-size: 0.78rem;
+  color: var(--text-2);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.dash-detail { background: var(--surface); border: 1px solid var(--blue-bd); border-radius: 18px; padding: 18px 20px; }
+.dash-table tfoot td { position: sticky; bottom: 0; background: var(--surface-2); font-weight: 600; }
+
+/* Pure-CSS Contextual Tooltips (Zero JS, Strict-CSP safe) */
+[data-tip] { position: relative; }
+[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 9px);
+  transform: translate(-50%, 4px);
+  background: #1e2430;
+  color: #f1f5f9;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  padding: 0.36rem 0.65rem;
+  border-radius: 8px;
+  font-size: 0.72rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 95;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+[data-tip]:hover::after,
+[data-tip]:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+
+@media (hover: none) and (pointer: coarse) {
+  [data-tip]::after { display: none; }
+}
+@media (max-width: 1100px) {
+  .dash-kpis, .dash-pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dash-findings { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .dash-kpis, .dash-pgrid { grid-template-columns: 1fr; }
+}
