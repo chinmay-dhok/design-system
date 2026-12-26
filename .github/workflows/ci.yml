@@ -30,7 +30,7 @@ jobs:
               txt = md.read_text(encoding="utf-8")
               for m in link_re.finditer(txt):
                   ref = m.group(1)
-                  if ref.startswith(("http://", "https://", "mailto:")):
+                  if ref.startswith(("http://", "https://", "mailto:", "{")):
                       continue
                   target = (md.parent / ref).resolve()
                   if not target.exists():
