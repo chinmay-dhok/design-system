@@ -1,8 +1,10 @@
-# Chinmay Dhok Portfolio Ecosystem Rules (v2.0)
+# Chinmay Dhok Portfolio Ecosystem Rules (v2.2)
 
-1. Canonical domain is `https://chinmaydhok.com/` (sub-apps: `learning.chinmaydhok.com`, `bootcamp.chinmaydhok.com`).
-2. Frame Chinmay's positioning around **IT -> Multi-Cloud -> Full-Spectrum 4-Pillar Security (CloudSec, AppSec, CodeSec, GRC & Privacy) + Hands-On Python/SQL/AI Builder**.
-3. Use `Google Sans Flex` / `Google Sans` / `Roboto` / `Roboto Mono` and semantic 4-pillar CSS variables (`portfolio.css` + `shared-page.css`).
-4. Never load external icon CDNs that violate CSP — use inline SVGs or allowlisted Google Material Symbols Rounded.
-5. Bump `service-worker.js` cache version and `?v=` asset query strings whenever `portfolio.css`, `portfolio.js`, `shared-page.css`, or `secbot.js` changes.
-6. Never include company/client confidential data, internal hostnames, or `Co-Authored-By` trailers in commits.
+1. Canonical public domain is `https://chinmaydhok.com/` (public academies: `learning.chinmaydhok.com`, `bootcamp.chinmaydhok.com`).
+2. Frame positioning around **IT -> Multi-Cloud -> Full-Spectrum 4-Pillar Security (CloudSec, AppSec, CodeSec, GRC & Privacy) + Hands-On Python/SQL/AI Builder**, using humble, generic scale phrasing on public surfaces (never expose confidential internal counts, project IDs, or client names).
+3. Typography: `Google Sans Flex` / `Google Sans` (headings/UI), `Roboto` (body), and `Roboto Mono` (code/telemetry). Use semantic M3 dark/light tokens (`portfolio.css`, `shared-page.css`, or `usage-dashboard-starter.css`).
+4. Enforce strict CSP (`script-src 'self'` — zero inline `<script>` tags, zero inline `on*` handlers, delegated `data-*` listeners, `textContent` / `replaceChildren()` DOM updates, and `rel="noopener noreferrer"` on all `target="_blank"` links).
+5. Prefer self-hosted inline SVG icon sprites (`sessionStorage`-cached path map) over external icon font CDNs so icons never flash ligature text or fail under strict CSP.
+6. Always bump `service-worker.js` `CACHE_NAME` AND `?v=N` query strings together whenever CSS/JS changes, guard SW cache writes on `response.ok && response.status === 200`, and use a network-only `sw.js` (`Cache-Control: private, no-store`) for Zero-Trust SSO apps.
+7. Include `AbortController` timeouts (`8s`), `200ms` input debounce, `.skeleton` loading states, and actionable `.state-box` retry UI on every async fetch.
+8. Never commit secrets, raw billing exports, `.pyc` files, or `Co-Authored-By` trailers.

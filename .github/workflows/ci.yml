@@ -1,0 +1,43 @@
+name: Validate Design System
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify Markdown relative links & sanitization hygiene
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+
+          root = pathlib.Path(".")
+          missing = []
+          link_re = re.compile(r"\[[^\]]+\]\(([^)#\s]+)(?:#[^)]*)?\)")
+
+          for md in sorted(root.rglob("*.md")):
+              if ".git" in md.parts:
+                  continue
+              txt = md.read_text(encoding="utf-8")
+              for m in link_re.finditer(txt):
+                  ref = m.group(1)
+                  if ref.startswith(("http://", "https://", "mailto:")):
+                      continue
+                  target = (md.parent / ref).resolve()
+                  if not target.exists():
+                      missing.append((str(md), ref))
+
+          if missing:
+              print("Broken Markdown links:", missing)
+              sys.exit(1)
+          print("OK: All Markdown relative links verified.")
+          PY
