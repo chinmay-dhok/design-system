@@ -1,10 +1,17 @@
-# Chinmay Dhok Design System & AI Agent Skills (v2.3)
+# Chinmay Dhok Design System & AI Agent Skills (v3.0 — Agentic Architect Edition)
 
-Authoritative **Material 3 Expressive, 4-Pillar Security Console, Zero-Trust Hub & Telemetry Dashboard** design system powering **[chinmaydhok.com](https://chinmaydhok.com/)**, companion academies (`learning.chinmaydhok.com` & `bootcamp.chinmaydhok.com`), subpages, print-to-PDF career artifacts, and automated cloud/AI cost monitors.
+Authoritative **Google Cloud Agentic Architect, 4-Pillar Security Console & Telemetry Dashboard** design system powering **[chinmaydhok.com](https://chinmaydhok.com/)**, companion academies (`learning.chinmaydhok.com` & `bootcamp.chinmaydhok.com`), subpages, Zero-Trust internal hubs, print-to-PDF career artifacts, and automated cloud/AI cost monitors.
 
 ---
 
-## What's New in v2.3 (December 2026)
+## What's New in v3.0 (December 2026 — Agentic Architect Elevation)
+
+- **Floating Pill Capsule Glass Header:** Sticky top navigation floats inside a `rounded-full` glass capsule (`backdrop-filter: blur(24px) saturate(1.18)`) with solid `#4285f4` / `#1a73e8` pill CTAs and high-contrast ghost buttons.
+- **True Obsidian & Alabaster Architectural Banding:** Replaces navy-tinted dark surfaces with neutral obsidian (`#0a0b0d` canvas, `#111317` alternating band, `#15181d` / `#1b1f25` cards, `rgba(255,255,255,0.09)` hairlines) and crisp alabaster light mode (`#ffffff` / `#f4f5f6` / `#f5f6f8`, `rgba(0,0,0,0.09)` hairlines).
+- **`Google Sans Flex` + `Google Sans Code` Pairing:** Pairs tight `-0.03em` `Google Sans Flex` display headings with uppercase `Google Sans Code` monospace kickers, stage indices (`STAGE 01`), and tabular telemetry readouts.
+- **4-Column Hairline Quick-Facts Ledger & `.aaa-ring-text` Spectrum:** Full-bleed `border-y` 4-column `<dl>` ledger strip below heroes, selective 4-stop `.aaa-ring-text` gradient (`#ea4335 -> #d93b7a -> #8b3fe6 -> #4285f4`), 2px spectrum divider rules, 5-segment `conic-gradient` domain share rings, sticky split-column timelines, and `32px` architectural closing CTA banners.
+
+## Highlights from v2.2 & v2.1
 
 - **Self-Hosted Inline SVG Icon Sprite (`sessionStorage` Cached):** Eliminates external Material Symbols font dependencies in strict-CSP apps (`icons.js` / `data-icon` hydration with `sessionStorage` path cache) so icons never flash ligature text or fail offline.
 - **Resilient Async UX Primitives:** Standardizes `AbortController` fetch timeouts (`8s` default, aborting superseded requests), `200ms` search input debounce, layout-stable `.skeleton` shimmer cards, and actionable `.state-box` retry panels.
@@ -24,7 +31,7 @@ Authoritative **Material 3 Expressive, 4-Pillar Security Console, Zero-Trust Hub
 
 | Reference Doc | Scope |
 | :--- | :--- |
-| [`SKILL.md`](SKILL.md) | Master AI agent ruleset for Antigravity, Claude Code, Cursor, and Jules (`v2.3`) |
+| [`SKILL.md`](SKILL.md) | Master AI agent ruleset for Antigravity, Claude Code, Cursor, and Jules (`v2.2`) |
 | [`references/web-design-tokens.md`](references/web-design-tokens.md) | M3 dark/light surfaces, 4-Pillar accents, typography scale & spring motion curves |
 | [`references/component-patterns.md`](references/component-patterns.md) | Radar console, Bento impact cards, 4-Pillar tablist, SVG project cards & dual-cloud credential accordions |
 | [`references/javascript-behaviors.md`](references/javascript-behaviors.md) | Delegated `data-*` events, `AbortController` timeouts, search debounce, inline SVG cache & `SecBot` live feed |
