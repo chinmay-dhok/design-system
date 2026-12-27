@@ -1,14 +1,14 @@
 ---
 name: chinmay-dhok-design-system
 description: >-
-  Authoritative v3.0 Agentic Architect Material 3 design system, strict-CSP engineering rules,
+  Authoritative v3.1 Cyber-Sapphire & Emerald Material 3 design system, strict-CSP engineering rules,
   and styling guide for Chinmay Dhok's portfolio ecosystem (chinmaydhok.com,
   academies, internal hubs, telemetry/cost dashboards, PDF career artifacts,
   GitHub profile README, Gemini Sparks, and LinkedIn content). Activate whenever
   generating, modifying, or reviewing any portfolio or companion web/PDF artifact.
 ---
 
-# Chinmay Dhok — Design System Skill (v3.0 — Agentic Architect Edition)
+# Chinmay Dhok — Design System Skill (v3.1 — Cyber-Sapphire & Emerald Edition)
 
 > **Purpose:** Single source of truth for design tokens, component patterns, strict-CSP JavaScript architecture, PWA caching, telemetry dashboards, and sanitized content voice across Chinmay Dhok's ecosystem. Treat these rules as **non-negotiable constraints**.
 
@@ -46,32 +46,32 @@ bootcamp.chinmaydhok.com (marsh-de-...)    ← DataSkills 10-Module Medallion Da
 
 ## 2. Typography, Color & 4-Pillar Tokens (Material 3)
 
-### 2.1 Official Typography Stack (`v3.0`)
-- **Display & UI Headings:** `'Google Sans Flex', 'Google Sans', ui-sans-serif, system-ui, sans-serif` (`600` weight, tight `-0.03em` tracking, `text-wrap: balance`, left-aligned section headers)
+### 2.1 Official Typography Stack (`v3.1`)
+- **Display & UI Headings:** `'Google Sans Flex', 'Google Sans', ui-sans-serif, system-ui, sans-serif` (`600` weight, tight `-0.03em` tracking, `text-wrap: balance`, left-aligned solid-ink section headers)
 - **Body Copy:** `'Google Sans Flex', 'Roboto', system-ui, sans-serif` (`400`–`500`, `1.56`–`1.62` line-height)
 - **Eyebrows, Stage Indices, Code & Telemetry:** `'Google Sans Code', 'Roboto Mono', ui-monospace, monospace` (`uppercase`, `0.08em` tracking on kickers; `font-variant-numeric: tabular-nums` on figures)
-- **Signature Spectrum Accent (`.aaa-ring-text` & `.aaa-spectrum-rule`):** Apply `linear-gradient(90deg, #ea4335 0%, #d93b7a 30%, #8b3fe6 64%, #4285f4 100%)` selectively to 1–3 key words per heading and as a `2px` hairline bar inside domain-share cards and above footer copyright rows.
-- **Icons:** Prefer **self-hosted inline SVG sprite paths** (`icons.js` / `data-icon` cached in `sessionStorage`) so icons never flash ligature text or depend on external font CDNs. Where `Material Symbols Rounded` is used on public pages, always set `aria-hidden="true"` on decorative glyphs.
+- **Signature Spectrum Accent (`.aaa-ring-text` & `.aaa-spectrum-rule`):** Apply Chinmay's own Cyber-Sapphire → Sky-Cyan → Emerald gradient (`linear-gradient(95deg, #38bdf8 0%, #60a5fa 48%, #34d399 100%)` in dark mode; `linear-gradient(95deg, #0284c7 0%, #2563eb 50%, #059669 100%)` in light mode) **sparingly** — strictly on the Hero focal phrase and Closing CTA (`Architect it.`), never on every section `h2` — plus as a `2px` hairline bar inside domain-share cards and above footer copyright rows.
+- **Icons:** Prefer **self-hosted inline SVG sprite paths** (`icons.js` / `data-icon` cached in `sessionStorage`) with distinct per-entity glyphs (never reuse generic 4-square `dashboard` boxes across distinct cards, never use raw OS cartoon emojis in curriculum UI, and never use `#0F172A` dark cutouts or `#F8FAFC` light-mode-invisible dots in inline SVGs). Where `Material Symbols Rounded` is used on public pages, load `FILL@0..1` and set `aria-hidden="true"` on decorative glyphs.
 
-### 2.2 Core Obsidian & Alabaster Architectural Tokens (`v3.0`)
+### 2.2 Core Midnight Slate & Cool Alabaster Architectural Tokens (`v3.1`)
 
 | Token | Dark Default (`:root`) | Light (`[data-theme="light"]`) | Purpose |
 | :--- | :--- | :--- | :--- |
-| `--bg` | `#0a0b0d` | `#ffffff` / `#f4f5f6` | Primary obsidian / alabaster canvas |
-| `--bg-band` | `#111317` | `#f4f5f6` | Alternating `border-y` architectural band |
-| `--surface` | `#15181d` | `#f5f6f8` / `#ffffff` | `24px` bordered cards (`-3px` hover lift) |
-| `--surface-variant` | `#1b1f25` | `#eceff4` | Nested chips, code blocks, segmented tabs |
-| `--text` | `#f2f3f5` | `#1e1e1e` | Primary high-contrast ink |
-| `--text-secondary` | `#a3a9b2` | `#5f5f5f` | Calm readable secondary copy |
-| `--accent-solid` | `#4285f4` | `#1a73e8` | Solid pill CTA buttons (`#ffffff` text) |
-| `--primary` | `#8ab4f8` | `#1a73e8` | Interactive accents & monospace kickers |
-| `--c-cloud` | `#60a5fa` / `#8ab4f8` | `#1a73e8` | Pillar 1 — Cloud & Zero-Trust |
-| `--c-app` | `#f28b82` | `#c5221f` | Pillar 2 — AppSec & VAPT |
-| `--c-code` | `#81c995` | `#137333` | Pillar 3 — Code & Supply Chain |
-| `--c-grc` | `#fdd663` | `#b06000` | Pillar 4 — GRC & Privacy |
-| `--border` | `rgba(255, 255, 255, 0.09)` | `rgba(0, 0, 0, 0.09)` | Crisp architectural hairlines |
+| `--bg` | `#080c14` | `#f8fafc` | Primary midnight slate / cool alabaster canvas |
+| `--bg-band` | `#0d1320` | `#f1f5f9` | Alternating `border-y` architectural band |
+| `--surface` | `#111927` | `#ffffff` | `24px` bordered cards (`-3px` hover lift) |
+| `--surface-variant` | `#172234` | `#e2e8f0` | Nested chips, code blocks, segmented tabs |
+| `--text` | `#f1f5f9` | `#0f172a` | Primary high-contrast ink |
+| `--text-secondary` | `#94a3b8` | `#475569` | Calm readable secondary copy |
+| `--accent-solid` | `#2563eb` | `#2563eb` | Solid Sapphire pill CTA buttons (`#ffffff` text) |
+| `--primary` | `#38bdf8` | `#0284c7` | Sky-Cyan interactive accents & monospace kickers |
+| `--c-cloud` | `#38bdf8` | `#0284c7` | Pillar 1 — Cloud & Zero-Trust |
+| `--c-app` | `#fb7185` | `#e11d48` | Pillar 2 — AppSec & VAPT |
+| `--c-code` | `#34d399` | `#059669` | Pillar 3 — Code & Supply Chain |
+| `--c-grc` | `#fbbf24` | `#d97706` | Pillar 4 — GRC & Privacy |
+| `--border` | `rgba(148, 163, 184, 0.13)` | `rgba(15, 23, 42, 0.09)` | Crisp architectural hairlines |
 
-> **Signature Layout Primitives (`v3.0`):**
+> **Signature Layout Primitives (`v3.1`):**
 > 1. **Floating Capsule Glass Navbar:** Sticky container (`padding-top: 0.75rem`) wrapping a `rounded-full` (`999px`) glass pill (`backdrop-filter: blur(24px) saturate(1.18)`).
 > 2. **4-Column Hairline Quick-Facts Ledger:** `border-y` `var(--bg-band)` `<dl>` divided by `1px` vertical hairlines with `Google Sans Code` uppercase `<dt>` labels and `[ACTION ↓]` links.
 > 3. **Sticky Split-Column Sections & Conic Domain Ring:** `0.84fr` sticky left column (`top: 104px`) paired with `1.16fr` right scrolling timeline/accordion, plus 5-segment `conic-gradient` domain share cards and `32px` closing CTA banners.

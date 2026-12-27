@@ -1,15 +1,15 @@
-# Chinmay Dhok Design System & AI Agent Skills (v3.0 — Agentic Architect Edition)
+# Chinmay Dhok Design System & AI Agent Skills (v3.1 — Cyber-Sapphire & Emerald Edition)
 
 Authoritative **Google Cloud Agentic Architect, 4-Pillar Security Console & Telemetry Dashboard** design system powering **[chinmaydhok.com](https://chinmaydhok.com/)**, companion academies (`learning.chinmaydhok.com` & `bootcamp.chinmaydhok.com`), subpages, Zero-Trust internal hubs, print-to-PDF career artifacts, and automated cloud/AI cost monitors.
 
 ---
 
-## What's New in v3.0 (December 2026 — Agentic Architect Elevation)
+## What's New in v3.1 (December 2026 — Own Cyber-Sapphire, Sky-Cyan & Emerald Identity)
 
-- **Floating Pill Capsule Glass Header:** Sticky top navigation floats inside a `rounded-full` glass capsule (`backdrop-filter: blur(24px) saturate(1.18)`) with solid `#4285f4` / `#1a73e8` pill CTAs and high-contrast ghost buttons.
-- **True Obsidian & Alabaster Architectural Banding:** Replaces navy-tinted dark surfaces with neutral obsidian (`#0a0b0d` canvas, `#111317` alternating band, `#15181d` / `#1b1f25` cards, `rgba(255,255,255,0.09)` hairlines) and crisp alabaster light mode (`#ffffff` / `#f4f5f6` / `#f5f6f8`, `rgba(0,0,0,0.09)` hairlines).
-- **`Google Sans Flex` + `Google Sans Code` Pairing:** Pairs tight `-0.03em` `Google Sans Flex` display headings with uppercase `Google Sans Code` monospace kickers, stage indices (`STAGE 01`), and tabular telemetry readouts.
-- **4-Column Hairline Quick-Facts Ledger & `.aaa-ring-text` Spectrum:** Full-bleed `border-y` 4-column `<dl>` ledger strip below heroes, selective 4-stop `.aaa-ring-text` gradient (`#ea4335 -> #d93b7a -> #8b3fe6 -> #4285f4`), 2px spectrum divider rules, 5-segment `conic-gradient` domain share rings, sticky split-column timelines, and `32px` architectural closing CTA banners.
+- **Floating Pill Capsule Glass Header:** Sticky top navigation floats inside a `rounded-full` glass capsule (`backdrop-filter: blur(24px) saturate(1.18)`) with solid `#2563eb` pill CTAs and high-contrast ghost buttons.
+- **Deep Midnight Slate & Cool Alabaster Architectural Banding:** Pairs deep midnight slate (`#080c14` canvas, `#0d1320` alternating band, `#111927` / `#172234` cards, `rgba(148,163,184,0.13)` hairlines) with cool alabaster light mode (`#f8fafc` / `#f1f5f9` / `#ffffff`, `rgba(15,23,42,0.09)` hairlines).
+- **`Google Sans Flex` + `Google Sans Code` Pairing:** Pairs tight `-0.03em` `Google Sans Flex` display headings (solid high-contrast ink on section `h2`s) with uppercase `Google Sans Code` monospace kickers, stage indices (`STAGE 01`), and tabular telemetry readouts.
+- **4-Column Hairline Quick-Facts Ledger & Signature `.aaa-ring-text` Spectrum:** Full-bleed `border-y` 4-column `<dl>` ledger strip below heroes, Chinmay's own Cyber-Sapphire → Sky-Cyan → Emerald `.aaa-ring-text` gradient (`#38bdf8 -> #60a5fa -> #34d399` dark / `#0284c7 -> #2563eb -> #059669` light, reserved selectively for hero & closing CTA focal words), 2px spectrum divider rules, 5-segment Cyber Jewel `conic-gradient` domain share rings, sticky split-column timelines, and `32px` architectural closing CTA banners.
 
 ## Highlights from v2.2 & v2.1
 
