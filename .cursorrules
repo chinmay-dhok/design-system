@@ -1,8 +1,8 @@
-# Chinmay Dhok Portfolio Ecosystem Rules (v2.2)
+# Chinmay Dhok Portfolio Ecosystem Rules (v3.0 — Agentic Architect Edition)
 
 1. Canonical public domain is `https://chinmaydhok.com/` (public academies: `learning.chinmaydhok.com`, `bootcamp.chinmaydhok.com`).
 2. Frame positioning around **IT -> Multi-Cloud -> Full-Spectrum 4-Pillar Security (CloudSec, AppSec, CodeSec, GRC & Privacy) + Hands-On Python/SQL/AI Builder**, using humble, generic scale phrasing on public surfaces (never expose confidential internal counts, project IDs, or client names).
-3. Typography: `Google Sans Flex` / `Google Sans` (headings/UI), `Roboto` (body), and `Roboto Mono` (code/telemetry). Use semantic M3 dark/light tokens (`portfolio.css`, `shared-page.css`, or `usage-dashboard-starter.css`).
+3. Typography & Surfaces: `Google Sans Flex` / `Google Sans` (`600` `-0.03em` left-aligned headings), `Google Sans Code` (uppercase `0.08em` kickers, stage indices, telemetry), obsidian dark (`#0a0b0d` / `#111317` / `#15181d`) & alabaster light (`#ffffff` / `#f4f5f6` / `#f5f6f8`), floating `rounded-full` glass capsule `.navbar`, and selective `.aaa-ring-text` 4-stop spectrum accents (`#ea4335 -> #d93b7a -> #8b3fe6 -> #4285f4`).
 4. Enforce strict CSP (`script-src 'self'` — zero inline `<script>` tags, zero inline `on*` handlers, delegated `data-*` listeners, `textContent` / `replaceChildren()` DOM updates, and `rel="noopener noreferrer"` on all `target="_blank"` links).
 5. Prefer self-hosted inline SVG icon sprites (`sessionStorage`-cached path map) over external icon font CDNs so icons never flash ligature text or fail under strict CSP.
 6. Always bump `service-worker.js` `CACHE_NAME` AND `?v=N` query strings together whenever CSS/JS changes, guard SW cache writes on `response.ok && response.status === 200`, and use a network-only `sw.js` (`Cache-Control: private, no-store`) for Zero-Trust SSO apps.

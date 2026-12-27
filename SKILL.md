@@ -1,14 +1,14 @@
 ---
 name: chinmay-dhok-design-system
 description: >-
-  Authoritative v2.2 Material 3 design system, strict-CSP engineering rules,
+  Authoritative v3.0 Agentic Architect Material 3 design system, strict-CSP engineering rules,
   and styling guide for Chinmay Dhok's portfolio ecosystem (chinmaydhok.com,
   academies, internal hubs, telemetry/cost dashboards, PDF career artifacts,
   GitHub profile README, Gemini Sparks, and LinkedIn content). Activate whenever
   generating, modifying, or reviewing any portfolio or companion web/PDF artifact.
 ---
 
-# Chinmay Dhok — Design System Skill (v2.2)
+# Chinmay Dhok — Design System Skill (v3.0 — Agentic Architect Edition)
 
 > **Purpose:** Single source of truth for design tokens, component patterns, strict-CSP JavaScript architecture, PWA caching, telemetry dashboards, and sanitized content voice across Chinmay Dhok's ecosystem. Treat these rules as **non-negotiable constraints**.
 
@@ -46,29 +46,36 @@ bootcamp.chinmaydhok.com (marsh-de-...)    ← DataSkills 10-Module Medallion Da
 
 ## 2. Typography, Color & 4-Pillar Tokens (Material 3)
 
-### 2.1 Official Typography Stack
-- **Display & UI Headings:** `'Google Sans Flex', 'Google Sans', system-ui, sans-serif` (`500`–`700`, tight `-0.02em` tracking)
-- **Body Copy:** `'Roboto', system-ui, sans-serif` (`400`–`500`, `1.6` line-height)
-- **Code, Metrics & Telemetry:** `'Roboto Mono', monospace` with `font-variant-numeric: tabular-nums`
+### 2.1 Official Typography Stack (`v3.0`)
+- **Display & UI Headings:** `'Google Sans Flex', 'Google Sans', ui-sans-serif, system-ui, sans-serif` (`600` weight, tight `-0.03em` tracking, `text-wrap: balance`, left-aligned section headers)
+- **Body Copy:** `'Google Sans Flex', 'Roboto', system-ui, sans-serif` (`400`–`500`, `1.56`–`1.62` line-height)
+- **Eyebrows, Stage Indices, Code & Telemetry:** `'Google Sans Code', 'Roboto Mono', ui-monospace, monospace` (`uppercase`, `0.08em` tracking on kickers; `font-variant-numeric: tabular-nums` on figures)
+- **Signature Spectrum Accent (`.aaa-ring-text` & `.aaa-spectrum-rule`):** Apply `linear-gradient(90deg, #ea4335 0%, #d93b7a 30%, #8b3fe6 64%, #4285f4 100%)` selectively to 1–3 key words per heading and as a `2px` hairline bar inside domain-share cards and above footer copyright rows.
 - **Icons:** Prefer **self-hosted inline SVG sprite paths** (`icons.js` / `data-icon` cached in `sessionStorage`) so icons never flash ligature text or depend on external font CDNs. Where `Material Symbols Rounded` is used on public pages, always set `aria-hidden="true"` on decorative glyphs.
 
-### 2.2 Core Surface & 4-Pillar Semantic Tokens
+### 2.2 Core Obsidian & Alabaster Architectural Tokens (`v3.0`)
 
 | Token | Dark Default (`:root`) | Light (`[data-theme="light"]`) | Purpose |
 | :--- | :--- | :--- | :--- |
-| `--bg` | `#0b0f17` / `#131314` | `#f8fafc` / `#f0f4f9` | Page canvas |
-| `--surface` | `rgba(22, 27, 38, 0.72)` / `#1e1f20` | `rgba(255, 255, 255, 0.86)` / `#ffffff` | Cards, sticky glass bars |
-| `--surface-variant` | `rgba(36, 44, 62, 0.65)` / `#25272a` | `#eef2f6` | Chips, code blocks, segmented tabs |
-| `--text` | `#e3e8f2` / `#e3e3e3` | `#0f172a` / `#1f1f1f` | Primary text |
-| `--text-secondary` | `#9aa4b8` / `#c4c7c5` | `#475569` / `#3c4043` | Secondary descriptions |
-| `--primary` | `#8ab4f8` | `#0b57d0` | Primary interactive accent |
-| `--c-cloud` | `#60a5fa` | `#1d4ed8` | Pillar 1 — Cloud & Zero-Trust |
-| `--c-app` | `#f87171` | `#b91c1c` | Pillar 2 — AppSec & VAPT |
-| `--c-code` | `#34d399` | `#047857` | Pillar 3 — Code & Supply Chain |
-| `--c-grc` | `#fbbf24` | `#b45309` | Pillar 4 — GRC & Privacy |
-| `--border` | `rgba(148, 163, 184, 0.16)` | `rgba(15, 23, 42, 0.10)` | Hairline borders |
+| `--bg` | `#0a0b0d` | `#ffffff` / `#f4f5f6` | Primary obsidian / alabaster canvas |
+| `--bg-band` | `#111317` | `#f4f5f6` | Alternating `border-y` architectural band |
+| `--surface` | `#15181d` | `#f5f6f8` / `#ffffff` | `24px` bordered cards (`-3px` hover lift) |
+| `--surface-variant` | `#1b1f25` | `#eceff4` | Nested chips, code blocks, segmented tabs |
+| `--text` | `#f2f3f5` | `#1e1e1e` | Primary high-contrast ink |
+| `--text-secondary` | `#a3a9b2` | `#5f5f5f` | Calm readable secondary copy |
+| `--accent-solid` | `#4285f4` | `#1a73e8` | Solid pill CTA buttons (`#ffffff` text) |
+| `--primary` | `#8ab4f8` | `#1a73e8` | Interactive accents & monospace kickers |
+| `--c-cloud` | `#60a5fa` / `#8ab4f8` | `#1a73e8` | Pillar 1 — Cloud & Zero-Trust |
+| `--c-app` | `#f28b82` | `#c5221f` | Pillar 2 — AppSec & VAPT |
+| `--c-code` | `#81c995` | `#137333` | Pillar 3 — Code & Supply Chain |
+| `--c-grc` | `#fdd663` | `#b06000` | Pillar 4 — GRC & Privacy |
+| `--border` | `rgba(255, 255, 255, 0.09)` | `rgba(0, 0, 0, 0.09)` | Crisp architectural hairlines |
 
-> **Internal Subpage Rule:** Internal pages (`strategic-playbook.html`, `privacy.html`, `security.html`, `analytics.html`) MUST use the exact `shared-page.css` classes (`.navbar`, `.navbar-inner`, `.nav-brand`, `.page-hero`, `.page-eyebrow`, `.surface-card`, `.btn`) and tokens (`--bg`, `--surface`, `--surface-variant`, `--text`, `--primary`, `--border`). Never invent unstyled `.card` or `--bg-panel` classes.
+> **Signature Layout Primitives (`v3.0`):**
+> 1. **Floating Capsule Glass Navbar:** Sticky container (`padding-top: 0.75rem`) wrapping a `rounded-full` (`999px`) glass pill (`backdrop-filter: blur(24px) saturate(1.18)`).
+> 2. **4-Column Hairline Quick-Facts Ledger:** `border-y` `var(--bg-band)` `<dl>` divided by `1px` vertical hairlines with `Google Sans Code` uppercase `<dt>` labels and `[ACTION ↓]` links.
+> 3. **Sticky Split-Column Sections & Conic Domain Ring:** `0.84fr` sticky left column (`top: 104px`) paired with `1.16fr` right scrolling timeline/accordion, plus 5-segment `conic-gradient` domain share cards and `32px` closing CTA banners.
+> 4. **Internal Subpage Rule:** Internal pages (`strategic-playbook.html`, `privacy.html`, `security.html`, `analytics.html`) MUST use the exact `shared-page.css` classes (`.navbar`, `.navbar-inner`, `.nav-brand`, `.page-hero`, `.page-eyebrow`, `.surface-card`, `.btn`).
 
 ### 2.3 Motion, Compact Card Scale & `[data-tip]` Tooltips
 - **M3 Spring Curves:** Spatial `cubic-bezier(0.38, 1.21, 0.22, 1.00)`, Effects `cubic-bezier(0.34, 0.80, 0.34, 1.00)`, Standard `cubic-bezier(0.2, 0, 0, 1)`. Disable all animations under `@media (prefers-reduced-motion: reduce)`.
