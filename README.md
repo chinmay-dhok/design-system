@@ -33,6 +33,7 @@ Authoritative **Google Cloud Agentic Architect, 4-Pillar Security Console & Tele
 | Reference Doc | Scope |
 | :--- | :--- |
 | [`DESIGN.md`](DESIGN.md) | Canonical machine-readable brand, color, typography, layout, motion & a11y spec (`v3.1`) |
+| [`dist/`](dist/) | Canonical strict-CSP shared bundle (`tokens.css`, `eco-nav.css`, `eco-nav.js`) + [`scripts/sync-ecosystem-ui.sh`](scripts/sync-ecosystem-ui.sh) |
 | [`SKILL.md`](SKILL.md) | Master AI agent ruleset for Antigravity, Claude Code, Cursor, and Jules (`v3.1`) |
 | [`references/web-design-tokens.md`](references/web-design-tokens.md) | M3 dark/light surfaces, 4-Pillar accents, typography scale & spring motion curves |
 | [`references/component-patterns.md`](references/component-patterns.md) | Radar console, Bento impact cards, 4-Pillar tablist, SVG project cards & dual-cloud credential accordions |

@@ -1,0 +1,39 @@
+name: Sync Ecosystem UI Bundle
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "dist/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  DO_NOT_TRACK: "1"
+
+jobs:
+  verify-bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Verify strict-CSP bundle syntax and hygiene
+        run: |
+          test -f dist/tokens.css
+          test -f dist/eco-nav.css
+          test -f dist/eco-nav.js
+          node --check dist/eco-nav.js
+          ! grep -nE '\.innerHTML\s*=|document\.write\(' dist/eco-nav.js
+          echo "OK: Canonical ecosystem-ui bundle verified."
+      - name: Sync notice
+        run: |
+          if [ -z "${{ secrets.ECOSYSTEM_SYNC_PAT }}" ]; then
+            echo "INFO: ECOSYSTEM_SYNC_PAT not configured. Run ./scripts/sync-ecosystem-ui.sh locally or add a fine-grained PAT to enable automatic cross-repo PR sync."
+          else
+            echo "ECOSYSTEM_SYNC_PAT detected — ready for automated downstream PR sync."
+          fi
