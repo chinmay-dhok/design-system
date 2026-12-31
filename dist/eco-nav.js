@@ -143,7 +143,6 @@
     const grid = document.createElement("div");
     grid.className = "eco-menu-grid";
     [
-      { label: "Chinmay OS", sub: "Launcher", href: "https://app.chinmaydhok.com/", icon: "grid", current: false, ext: true },
       { label: "Portfolio", sub: "Public", href: "https://chinmaydhok.com/", icon: "globe", current: false, ext: true },
       { label: "Chinmay Hub", sub: "Google SSO", href: "https://hub.chinmaydhok.com/", icon: "cloud", current: false, ext: true },
       { label: "Learning", sub: "Current", href: `${base}index.html`, icon: "school", current: true, ext: false },
