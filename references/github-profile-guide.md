@@ -1,120 +1,50 @@
-# GitHub Profile README Guide
+# GitHub Profile README Guide (v3.2 — Self-Hosted Dual-Theme SVGs)
 
-Rules for maintaining the `chinmay-dhok/chinmay-dhok` repository's `README.md`.
+Rules for maintaining the `chinmay-dhok/chinmay-dhok` profile repository (`README.md`, `assets/*.svg`, `scripts/`, and `.github/workflows/`).
+
+> **Zero External Widget Policy:** Do **not** embed `capsule-render.vercel.app`, `github-readme-streak-stats.herokuapp.com`, `github-readme-stats.vercel.app`, or `img.shields.io`. All visuals are **self-hosted dual-theme SVGs** committed inside `assets/` and rendered via GitHub's native `<picture><source media="(prefers-color-scheme: dark)">` element.
 
 ---
 
 ## Structure (Top to Bottom)
 
-1. **Dynamic Header Banner** — `capsule-render` waving gradient
-2. **Contact Badges** — shields.io badge row
-3. **Tagline** — Italicized mission statement
-4. **Interactive Ecosystem CTA** — Large badges linking to portfolio and playbook
-5. **Executive Summary** — Short professional bio with blockquote
-6. **Technical Arsenal** — 3-column `<table>` with shield badges
-7. **Featured Projects** — Markdown table with emoji prefixes
-8. **Core Achievements** — Bullet list with quantified metrics
-9. **Certifications** — Inside `<details>` collapsible
-10. **GitHub Stats** — `github-readme-stats` + `github-readme-streak-stats`
+1. **Dual-Theme Hero Card** — `./assets/hero-{dark,light}.svg` (`900×214`, obsidian `#0a0b0d` / alabaster `#f8f9fb`, shield-spark emblem from `chinmaydhok.com/icons/logo.svg`, orbital hairlines, `2px` 4-stop spectrum rule `#ea4335 → #d93b7a → #8b3fe6 → #4285f4`).
+2. **WCAG AA CTA Pill Row** — Self-hosted `36px` SVG pills (`#0b57d0` primary with `#ffffff` ink `6.39:1` AA on `chinmaydhok.com`; architectural hairline pills for `Cyber Safety Check`, `Live Status · 8/8`, `Google Skills`, `LinkedIn`, and `Email`).
+3. **4-Column Quick-Facts Ledger** — `./assets/ledger-{dark,light}.svg` (`900×106`, hairline dividers, tabular metrics: `6+ yrs`, `ISO & SOC 2`, `22 + 8`, `8 / 8 Up`).
+4. **Concise Executive Summary** — 2 short paragraphs in real Markdown text (humble phrasing, zero buzzword soup, no employer names).
+5. **Four-Pillar Security Architecture** — `./assets/pillars-{dark,light}.svg` (`900×200`, `#8ab4f8`/`#0b57d0` CloudSec · `#f28b82`/`#c5221f` AppSec · `#81c995`/`#137333` CodeSec · `#fdd663`/`#945200` GRC & AI) paired with a `<details>` searchable text stack table.
+6. **Selected Work — Flagship Public Platforms (Spotlight)** — 3 side-by-side clickable SVG cards (`width="32%"` inside `<p align="center">`, never inside a bordered `<table>`) mirroring `chinmaydhok.com`'s Editorial Spotlight wireframes (`Security Portfolio`, `Cyber Safety Check`, `Live Status Monitor`).
+7. **Public Toolkits & Engineering Builds** — Flat Hairline Index Markdown table (public repos only; use `<code>SOC&nbsp;2</code>` for multi-word tags so they never wrap mid-badge).
+8. **Private Zero-Trust & Invite-Only Labs** — Tucked cleanly inside a collapsed `<details>` block so public visitors are never bounced into Cloudflare Access SSO walls at the top of the profile.
+9. **Verified Credentials** — Summary bullets + `<details>` accordions for Google Skills badges and Microsoft certifications.
+10. **Self-Hosted GitHub Activity Heatmap** — `./assets/activity-{dark,light}.svg` (`900×258`, 53×7 rounded heatmap + 6-metric ledger), regenerated daily by `.github/workflows/update-activity.yml` (`scripts/generate_activity_svg.py`) with empty-response overwrite protection.
+11. **Spectrum Hairline Footer** — `./assets/divider-{dark,light}.svg` + quiet `<sub>` attribution and link to `./SECURITY.md`.
 
 ---
 
-## Critical Rules
+## Color & Typography Contract (DESIGN.md v3.1)
 
-### 1. Header Banner (NEVER REMOVE)
+| Role | Dark (`#0d1117` GitHub canvas) | Light (`#ffffff` GitHub canvas) |
+| :--- | :--- | :--- |
+| Card canvas | `#0a0b0d` / `#15181d` | `#f8f9fb` / `#ffffff` |
+| Hairline border | `rgba(255,255,255,0.10)` | `rgba(0,0,0,0.10)` |
+| Primary ink | `#f2f3f5` | `#1e1e1e` |
+| Secondary / Muted | `#a3a9b2` / `#8e96a3` | `#595e66` / `#586475` |
+| Solid primary CTA | `#0b57d0` (`#ffffff` ink) | `#0b57d0` (`#ffffff` ink) |
+| 4-Pillar accents | `#8ab4f8` · `#f28b82` · `#81c995` · `#fdd663` | `#0b57d0` · `#c5221f` · `#137333` · `#945200` |
+| Spectrum rule | `linear-gradient(90deg, #ea4335 0%, #d93b7a 30%, #8b3fe6 64%, #4285f4 100%)` | Same |
 
-```html
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2563eb,0ea5e9,38bdf8&height=200&section=header&text=Chinmay%20Dhok&fontSize=70&fontAlignY=35&desc=Senior%20Information%20Security%20Analyst%20%7C%20Cloud%20Architect&descAlignY=55&descSize=20" width="100%" />
-</div>
-```
-
-**Color scheme:** `2563eb,0ea5e9,38bdf8` (matches portfolio primary/tertiary gradient)
-
-### 2. Badge Color Scheme
-
-All `shields.io` badges use this palette:
-
-| Color | Hex | Usage |
-|---|---|---|
-| Primary Blue | `2563eb` | Portfolio, playbook CTAs |
-| Cyan | `0ea5e9` | Playbook, secondary CTAs |
-| Red | `EA4335` | Portfolio highlight badge |
-| Dark | `252525` | GitHub badge |
-| Azure Blue | `0078D4` | Azure badges |
-| GCP Blue | `4285F4` | Google Cloud badges |
-| AWS Dark | `232F3E` | AWS badges |
-| Purple | `8E75B2` | Gemini AI badges |
-
-**Badge style:** Always `style=for-the-badge` for CTAs, `style=flat-square` for tech stack badges.
-
-### 3. Technical Arsenal Table
-
-Must remain a centered 3-column `<table>` with `width="100%"`:
-
-```markdown
-| Column | Title | Contents |
-|---|---|---|
-| 1 (33%) | ☁️ Cloud & Infrastructure | GCP, Azure, AWS, Terraform |
-| 2 (33%) | 🔐 Security & DevSecOps | Zero Trust, GitHub Actions, Tailscale, BurpSuite |
-| 3 (33%) | 🤖 AI & Automation | Python, Gemini API, Bash, Docker |
-```
-
-When adding a new technology, add a new `<img>` badge inside the appropriate column's `<td>`.
-
-### 4. Featured Projects Table
-
-```markdown
-| 🏆 Featured Project | 💡 Description | 🛠️ Tech Stack |
-|---|---|---|
-| {emoji} [**{Title}**]({url}) | {1-line description} | `Tech1` `Tech2` `Tech3` |
-```
-
-**Emoji conventions:**
-- 🛡️ = Security/architecture project
-- 🎯 = Offensive security/VAPT
-- 🔍 = Compliance/auditing
-- 🔗 = Supply chain/dependency
-- 🤖 = AI/automation
-
-### 5. Certifications Collapsible
-
-```html
-<details>
-<summary><b>View Microsoft Certifications (Click to Expand)</b></summary>
-<br>
-
-- **Microsoft Certified: {Name}** ({Code})
-...
-</details>
-```
-
-### 6. Stats Widgets
-
-```html
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chinmay-dhok&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb&text_color=1a1a2e" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chinmay-dhok&theme=transparent&hide_border=true&ring=2563eb&fire=EA4335&currStreakLabel=2563eb" height="150" />
-</div>
-```
+- Because SVG `<img>` elements cannot load Google Fonts, always list `'Google Sans Flex','Google Sans'` and `'Google Sans Code'` first with crisp cross-platform system fallbacks.
 
 ---
 
-## Adding a New Certification
+## Automation, Hygiene & Accessibility Rules
 
-1. Add it to the `<details>` list under Certifications
-2. If it's a non-Microsoft cert, create a new subsection (e.g., `### 📜 Google Credentials`)
-
-## Adding a New Project
-
-1. Add a row to the Featured Projects table
-2. Choose the appropriate emoji prefix
-3. Ensure the repo exists and is public on GitHub
-4. Update the tech stack with inline code blocks
-
-## Updating the Executive Summary
-
-Keep it under 3 sentences. Always include:
-- Years of experience (update annually)
-- Key domains: "Enterprise Information Security, Zero-Trust Architecture, and AI-Assisted DevSecOps"
-- Core value proposition blockquote
+1. **Every SVG must include `<title>` and `<desc>`** and contain zero `<script>`, inline `on*` handlers, or external URLs (only `xmlns="http://www.w3.org/2000/svg"`).
+2. **Every `<img>` in `README.md` must have a non-empty `alt` attribute** and reference a local file that exists in `assets/`.
+3. **SHA-pin all GitHub Actions workflows** and keep `scripts/check_hygiene.py` passing on every push and PR via `.github/workflows/hygiene.yml`.
+4. **Update generators instead of hand-editing SVGs:**
+   - Static brand SVGs: `python3 scripts/generate_brand_svgs.py`
+   - Contribution heatmap SVGs: `python3 scripts/generate_activity_svg.py --login chinmay-dhok`
+   - Hygiene gate: `python3 scripts/check_hygiene.py`
+5. **Visually inspect both GitHub Dark (`#0d1117`) and Light (`#ffffff`) renders** in headless Chrome before merging visual updates.
