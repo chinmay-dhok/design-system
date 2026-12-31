@@ -1,0 +1,58 @@
+/* Chinmay Dhok Ecosystem — Canonical Design Tokens v3.1 (WCAG 2.2 AA · Strict CSP) */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+:root {
+  --eco-bg: #0a0b0d;
+  --eco-bg-band: #111317;
+  --eco-surface: #15181d;
+  --eco-surface-variant: #1b1f25;
+  --eco-text: #f2f3f5;
+  --eco-text-secondary: #a3a9b2;
+  --eco-muted: #8e96a3;
+  --eco-border: rgba(255, 255, 255, 0.09);
+  --eco-border-strong: rgba(255, 255, 255, 0.18);
+
+  --eco-accent-solid: #0b57d0;
+  --eco-accent-solid-hover: #1b66de;
+  --eco-cta-ink: #ffffff;
+  --eco-primary: #8ab4f8;
+
+  --eco-c-cloud: #8ab4f8;
+  --eco-c-app: #f28b82;
+  --eco-c-code: #81c995;
+  --eco-c-grc: #fdd663;
+
+  --eco-spectrum: linear-gradient(90deg, #ea4335 0%, #d93b7a 30%, #8b3fe6 64%, #4285f4 100%);
+  --eco-font-sans: 'Google Sans Flex', 'Google Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --eco-font-mono: 'Google Sans Code', 'Roboto Mono', ui-monospace, monospace;
+}
+
+[data-theme="light"] {
+  --eco-bg: #ffffff;
+  --eco-bg-band: #f4f5f6;
+  --eco-surface: #f5f6f8;
+  --eco-surface-variant: #eceff4;
+  --eco-text: #1e1e1e;
+  --eco-text-secondary: #595e66;
+  --eco-muted: #586475;
+  --eco-border: rgba(0, 0, 0, 0.09);
+  --eco-border-strong: rgba(0, 0, 0, 0.18);
+
+  --eco-accent-solid: #0b57d0;
+  --eco-accent-solid-hover: #0842a0;
+  --eco-cta-ink: #ffffff;
+  --eco-primary: #0b57d0;
+
+  --eco-c-cloud: #0b57d0;
+  --eco-c-app: #c5221f;
+  --eco-c-code: #137333;
+  --eco-c-grc: #945200;
+}
+
+html, body {
+  overflow-x: clip;
+}
