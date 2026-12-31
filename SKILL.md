@@ -1,14 +1,9 @@
 ---
 name: chinmay-dhok-design-system
-description: >-
-  Authoritative v3.0 Agentic Architect Material 3 design system, strict-CSP engineering rules,
-  and styling guide for Chinmay Dhok's portfolio ecosystem (chinmaydhok.com,
-  academies, internal hubs, telemetry/cost dashboards, PDF career artifacts,
-  GitHub profile README, Gemini Sparks, and LinkedIn content). Activate whenever
-  generating, modifying, or reviewing any portfolio or companion web/PDF artifact.
+description: Authoritative v3.1 Agentic Architect Material 3 design system, DESIGN.md token contract, strict-CSP engineering rules, and styling guide for Chinmay Dhok's portfolio ecosystem (chinmaydhok.com, app.chinmaydhok.com, academies, internal hubs, telemetry/cost dashboards, PDF career artifacts, GitHub profile README, Gemini Sparks, and LinkedIn). Activate when generating, modifying, or reviewing any portfolio or companion web/PDF artifact.
 ---
 
-# Chinmay Dhok — Design System Skill (v3.0 — Agentic Architect Edition)
+# Chinmay Dhok — Design System Skill (v3.1 — Agentic Architect Edition)
 
 > **Purpose:** Single source of truth for design tokens, component patterns, strict-CSP JavaScript architecture, PWA caching, telemetry dashboards, and sanitized content voice across Chinmay Dhok's ecosystem. Treat these rules as **non-negotiable constraints**.
 
@@ -62,10 +57,11 @@ bootcamp.chinmaydhok.com (marsh-de-...)    ← DataSkills 10-Module Medallion Da
 | `--surface` | `#15181d` | `#f5f6f8` / `#ffffff` | `24px` bordered cards (`-3px` hover lift) |
 | `--surface-variant` | `#1b1f25` | `#eceff4` | Nested chips, code blocks, segmented tabs |
 | `--text` | `#f2f3f5` | `#1e1e1e` | Primary high-contrast ink |
-| `--text-secondary` | `#a3a9b2` | `#5f5f5f` | Calm readable secondary copy |
-| `--accent-solid` | `#4285f4` | `#1a73e8` | Solid pill CTA buttons (`#ffffff` text) |
-| `--primary` | `#8ab4f8` | `#1a73e8` | Interactive accents & monospace kickers |
-| `--c-cloud` | `#60a5fa` / `#8ab4f8` | `#1a73e8` | Pillar 1 — Cloud & Zero-Trust |
+| `--text-secondary` | `#a3a9b2` | `#595e66` | Calm readable secondary copy (`>= 6.2:1`) |
+| `--muted` | `#8e96a3` | `#586475` | Captions & metadata (`>= 4.6:1` WCAG AA) |
+| `--accent-solid` | `#0b57d0` | `#0b57d0` | Solid pill CTA buttons & `.skip-link` (`#ffffff` ink, `6.39:1` AA) |
+| `--primary` | `#8ab4f8` | `#0b57d0` | Interactive accents & monospace kickers |
+| `--c-cloud` | `#60a5fa` / `#8ab4f8` | `#0b57d0` | Pillar 1 — Cloud & Zero-Trust |
 | `--c-app` | `#f28b82` | `#c5221f` | Pillar 2 — AppSec & VAPT |
 | `--c-code` | `#81c995` | `#137333` | Pillar 3 — Code & Supply Chain |
 | `--c-grc` | `#fdd663` | `#b06000` | Pillar 4 — GRC & Privacy |
@@ -77,8 +73,9 @@ bootcamp.chinmaydhok.com (marsh-de-...)    ← DataSkills 10-Module Medallion Da
 > 3. **Sticky Split-Column Sections & Conic Domain Ring:** `0.84fr` sticky left column (`top: 104px`) paired with `1.16fr` right scrolling timeline/accordion, plus 5-segment `conic-gradient` domain share cards and `32px` closing CTA banners.
 > 4. **Internal Subpage Rule:** Internal pages (`strategic-playbook.html`, `privacy.html`, `security.html`, `analytics.html`) MUST use the exact `shared-page.css` classes (`.navbar`, `.navbar-inner`, `.nav-brand`, `.page-hero`, `.page-eyebrow`, `.surface-card`, `.btn`).
 
-### 2.3 Motion, Compact Card Scale & `[data-tip]` Tooltips
-- **M3 Spring Curves:** Spatial `cubic-bezier(0.38, 1.21, 0.22, 1.00)`, Effects `cubic-bezier(0.34, 0.80, 0.34, 1.00)`, Standard `cubic-bezier(0.2, 0, 0, 1)`. Disable all animations under `@media (prefers-reduced-motion: reduce)`.
+### 2.3 Motion, Progressive View Transitions, Compact Card Scale & `[data-tip]` Tooltips
+- **M3 Spring Curves & View Transitions:** Spatial `cubic-bezier(0.38, 1.21, 0.22, 1.00)`, Effects `cubic-bezier(0.34, 0.80, 0.34, 1.00)`, Standard `cubic-bezier(0.2, 0, 0, 1)`. Opt into progressive cross-document transitions via `@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }`, never use `transition: all`, and disable animations under `@media (prefers-reduced-motion: reduce)`.
+- **Mobile & PWA Navigation Hygiene:** Mount the WAI-ARIA 9-dot Ecosystem Switcher across all web properties (natural forward `Tab` close, zero focus trap) and strip `target="_blank"` on mobile/coarse-pointer/standalone-PWA viewports so cross-app jumps navigate in-place.
 - **Compact Unified Density:** Keep impact/KPI grids uniform in height; place deep details inside keyboard-accessible accordions (`aria-expanded` + `hidden`/`inert` when collapsed so hidden links never trap Tab focus) or inline spotlight drawers.
 - **Pure-CSS `[data-tip]` Tooltips:** Attach `data-tip="..."` + `tabindex="0"` for contextual hover/focus hints; ensure parent containers keep `overflow: visible` and hide tooltips on `@media (hover: none)`.
 
