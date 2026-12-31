@@ -1,12 +1,13 @@
-# Chinmay Dhok Design System & AI Agent Skills (v3.0 — Agentic Architect Edition)
+# Chinmay Dhok Design System & AI Agent Skills (v3.1 — Agentic Architect Edition)
 
-Authoritative **Google Cloud Agentic Architect, 4-Pillar Security Console & Telemetry Dashboard** design system powering **[chinmaydhok.com](https://chinmaydhok.com/)**, companion academies (`learning.chinmaydhok.com` & `bootcamp.chinmaydhok.com`), subpages, Zero-Trust internal hubs, print-to-PDF career artifacts, and automated cloud/AI cost monitors.
+Authoritative **Google Cloud Agentic Architect, 4-Pillar Security Console & Telemetry Dashboard** design system powering **[chinmaydhok.com](https://chinmaydhok.com/)**, **[app.chinmaydhok.com](https://app.chinmaydhok.com/)**, **[status.chinmaydhok.com](https://status.chinmaydhok.com/)**, companion academies (`learning.chinmaydhok.com`), Zero-Trust internal hubs (`hub.chinmaydhok.com`), print-to-PDF career artifacts, and automated cloud/AI cost monitors.
 
 ---
 
-## What's New in v3.0 (December 2026 — Agentic Architect Elevation)
+## What's New in v3.1 & v3.0 (December 2026 — Agentic Architect & WCAG AA Elevation)
 
-- **Floating Pill Capsule Glass Header:** Sticky top navigation floats inside a `rounded-full` glass capsule (`backdrop-filter: blur(24px) saturate(1.18)`) with solid `#4285f4` / `#1a73e8` pill CTAs and high-contrast ghost buttons.
+- **Canonical [`DESIGN.md`](DESIGN.md) + WCAG 2.2 AA Solid CTAs:** Machine-readable `DESIGN.md` contract for Antigravity & Stitch, upgrading solid primary CTA pills and skip links to `#0b57d0` (`6.39:1` AA contrast with `#ffffff`), enforcing `>= 4.6:1` muted caption tokens, progressive `@view-transition { navigation: auto; }`, universal WAI-ARIA 9-dot Ecosystem Switchers, and mobile/PWA in-place link navigation.
+- **Floating Pill Capsule Glass Header:** Sticky top navigation floats inside a `rounded-full` glass capsule (`backdrop-filter: blur(24px) saturate(1.18)`) with solid `#0b57d0` pill CTAs and high-contrast ghost buttons.
 - **True Obsidian & Alabaster Architectural Banding:** Replaces navy-tinted dark surfaces with neutral obsidian (`#0a0b0d` canvas, `#111317` alternating band, `#15181d` / `#1b1f25` cards, `rgba(255,255,255,0.09)` hairlines) and crisp alabaster light mode (`#ffffff` / `#f4f5f6` / `#f5f6f8`, `rgba(0,0,0,0.09)` hairlines).
 - **`Google Sans Flex` + `Google Sans Code` Pairing:** Pairs tight `-0.03em` `Google Sans Flex` display headings with uppercase `Google Sans Code` monospace kickers, stage indices (`STAGE 01`), and tabular telemetry readouts.
 - **4-Column Hairline Quick-Facts Ledger & `.aaa-ring-text` Spectrum:** Full-bleed `border-y` 4-column `<dl>` ledger strip below heroes, selective 4-stop `.aaa-ring-text` gradient (`#ea4335 -> #d93b7a -> #8b3fe6 -> #4285f4`), 2px spectrum divider rules, 5-segment `conic-gradient` domain share rings, sticky split-column timelines, and `32px` architectural closing CTA banners.
@@ -31,7 +32,8 @@ Authoritative **Google Cloud Agentic Architect, 4-Pillar Security Console & Tele
 
 | Reference Doc | Scope |
 | :--- | :--- |
-| [`SKILL.md`](SKILL.md) | Master AI agent ruleset for Antigravity, Claude Code, Cursor, and Jules (`v2.2`) |
+| [`DESIGN.md`](DESIGN.md) | Canonical machine-readable brand, color, typography, layout, motion & a11y spec (`v3.1`) |
+| [`SKILL.md`](SKILL.md) | Master AI agent ruleset for Antigravity, Claude Code, Cursor, and Jules (`v3.1`) |
 | [`references/web-design-tokens.md`](references/web-design-tokens.md) | M3 dark/light surfaces, 4-Pillar accents, typography scale & spring motion curves |
 | [`references/component-patterns.md`](references/component-patterns.md) | Radar console, Bento impact cards, 4-Pillar tablist, SVG project cards & dual-cloud credential accordions |
 | [`references/javascript-behaviors.md`](references/javascript-behaviors.md) | Delegated `data-*` events, `AbortController` timeouts, search debounce, inline SVG cache & `SecBot` live feed |
